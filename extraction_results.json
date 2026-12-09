@@ -1,0 +1,57 @@
+[
+    {
+        "status": "success",
+        "attempts": 1,
+        "data": {
+            "customer_name": "Arun",
+            "product": "CloudDesk Pro",
+            "issue_type": "Billing",
+            "urgency": 4,
+            "summary": "Charged twice for monthly subscription"
+        }
+    },
+    {
+        "status": "success",
+        "attempts": 1,
+        "data": {
+            "customer_name": "Priya",
+            "product": "ReportMaster",
+            "issue_type": "Technical",
+            "urgency": 4,
+            "summary": "ReportMaster crashes every time exporting a PDF report, blocking daily work"
+        }
+    },
+    {
+        "status": "success",
+        "attempts": 1,
+        "data": {
+            "customer_name": "Rahul",
+            "product": "TaskFlow",
+            "issue_type": "Account",
+            "urgency": 1,
+            "summary": "Need to update registered email address"
+        }
+    },
+    {
+        "status": "success",
+        "attempts": 1,
+        "data": {
+            "customer_name": "Divya",
+            "product": "SecureCloud",
+            "issue_type": "Technical",
+            "urgency": 5,
+            "summary": "Cannot access any stored files, entire team affected"
+        }
+    },
+    {
+        "status": "success",
+        "attempts": 1,
+        "data": {
+            "customer_name": "Karthik",
+            "product": "InvoicePro",
+            "issue_type": "Billing",
+            "urgency": 3,
+            "summary": "Has not received requested refund"
+        }
+    }
+]

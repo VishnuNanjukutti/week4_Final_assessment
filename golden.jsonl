@@ -1,0 +1,12 @@
+{"ticket": "My subscription renewal charged me twice.", "expected": "Billing"}
+{"ticket": "I requested a refund but have not received it.", "expected": "Billing"}
+{"ticket": "The amount on my invoice is incorrect.", "expected": "Billing"}
+{"ticket": "I upgraded my plan but was charged the wrong amount.", "expected": "Billing"}
+{"ticket": "The application freezes whenever I open the dashboard.", "expected": "Technical"}
+{"ticket": "The payment page crashes before checkout.", "expected": "Technical"}
+{"ticket": "I receive an error whenever I download a report.", "expected": "Technical"}
+{"ticket": "The password reset page displays a server error.", "expected": "Technical"}
+{"ticket": "I forgot my password and need to reset it.", "expected": "Account"}
+{"ticket": "I want to update my registered phone number.", "expected": "Account"}
+{"ticket": "My account is locked after several login attempts.", "expected": "Account"}
+{"ticket": "I need to change my account notification preferences.", "expected": "Account"}

@@ -1,0 +1,11 @@
+id,type,question,expected,expected_page,answer,sources,result,failure_reason,response_time_seconds
+1,answerable,What is the minimum RAM required to run CloudDesk Pro?,4 GB,2,The minimum memory requirement is 4 GB RAM.,"[1, 2, 4]",FAIL,Unnecessary source citations,2.14
+2,answerable,How much does the Premium plan cost per user per month?,19,4,The Premium plan costs USD 19 per user per month.,"[4, 8]",FAIL,Unnecessary source citations,1.65
+3,answerable,When does the password reset link expire?,30 minutes,5,After 30 minutes.,"[5, 8]",FAIL,Unnecessary source citations,2.79
+4,answerable,How long does CloudDesk Pro retain file version history?,30 days,6,CloudDesk Pro retains file version history for 30 days.,"[1, 6, 8]",FAIL,Unnecessary source citations,1.65
+5,answerable,What does synchronization error E102 indicate?,cannot connect,7,Error E102 indicates that the application cannot connect to the synchronization service.,"[2, 7, 8]",FAIL,Unnecessary source citations,2.42
+6,answerable,What are the standard customer support hours?,09:00|18:00|UTC|Monday|Friday,8,"Standard customer support is available Monday through Friday, from 09:00 to 18:00 UTC.","[4, 8]",FAIL,Unnecessary source citations,1.9
+7,unanswerable,What is the capital of France?,I don't know.,,I don't know.,[],PASS,,4.28
+8,unanswerable,Who invented the telephone?,I don't know.,,I don't know.,[],PASS,,3.55
+9,unanswerable,What is the CloudDesk Pro Enterprise plan price?,I don't know.,,I don't know.,[],PASS,,2.68
+10,unanswerable,What is the CloudDesk Pro refund policy?,I don't know.,,I don't know.,[],PASS,,1.98

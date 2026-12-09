@@ -1,0 +1,32 @@
+Prompt Engineering - Evaluation Analysis
+
+Model: meta/muse-ember-1.1:free
+Temperature: 0
+Golden dataset: 12 support tickets
+
+Version 1:
+Correct predictions: 12/12
+Accuracy: 100%
+
+Version 2:
+Correct predictions: 12/12
+Accuracy: 100%
+
+Accuracy improvement: 0.00 percentage points
+
+Analysis:
+Both prompt versions correctly classified all 12 tickets.
+The baseline prompt was sufficient for the selected dataset.
+
+Version 2 provides clearer category definitions, explicit
+constraints, business context and classification examples.
+
+Version 2 is selected for further integration because its
+classification rules are more explicit and maintainable.
+
+However, the current evaluation does not demonstrate an
+accuracy improvement. A larger and more challenging dataset
+would be needed to compare their robustness.
+
+API failures: 0
+Incorrect predictions: 0
