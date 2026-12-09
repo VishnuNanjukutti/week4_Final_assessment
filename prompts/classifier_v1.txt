@@ -1,0 +1,7 @@
+Classify the given support ticket into one of the following categories:
+
+Billing
+Technical
+Account
+
+Return only the category name.
